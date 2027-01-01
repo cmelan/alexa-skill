@@ -1,0 +1,54 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "nova assistent",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AskIntent",
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "frage {question}",
+            "erkläre {question}",
+            "sag mir {question}",
+            "ich möchte wissen {question}"
+          ]
+        },
+        {
+          "name": "ClearConversationIntent",
+          "slots": [],
+          "samples": [
+            "neues gespräch",
+            "beginne ein neues gespräch",
+            "lösche das gespräch"
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}
